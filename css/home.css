@@ -1,0 +1,91 @@
+.accueil {
+	background-image: url(../assets/teaser_adf_5\ 1.png);
+	position: relative;
+	height: 500px;
+}
+
+#video {
+	position: absolute;
+	object-fit: cover;
+	height: 100%;
+	min-width: 100%;
+}
+
+main > .damier {
+	width: 100%;
+}
+
+h1 {
+	font-family: "Fitgree";
+	font-size: 32px;
+}
+
+h3 {
+	font-family: "Permanent Marker";
+	font-size: 30px;
+	font-weight: 400;
+}
+
+.boite1 {
+	position: absolute;
+	color: white;
+	background-color: rgb(0 0 0 / 40%);
+	height: 100%;
+	display: flex;
+	flex-direction: column;
+	gap: 3px;
+	padding: 10px;
+}
+
+.boite1 > button {
+	padding: 8px;
+	border: none;
+	background-color: black;
+	color: white;
+	margin-top: 24px;
+	width: 85%;
+	align-self: center;
+}
+
+.visites {
+	padding: 10px;
+	background-color: #feea0f;
+}
+
+.horaires {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+}
+
+.rotate {
+	background-color: #000000;
+	color: white;
+	box-shadow: 5px 5px 0px 0px #00000059;
+	width: 46%;
+	transform: rotate(-2deg);
+	padding: 11px;
+}
+
+.horaires > #December > table > caption {
+	background-color: #feea0f;
+	box-shadow: 0px 3px 3px 0px #000000;
+	color: #000000;
+	font-weight: 800;
+}
+
+@media screen and (min-width: 768px) {
+	.boite1 > p {
+		width: 83%;
+	}
+
+	h3 {
+		width: 43%;
+	}
+
+	.boite1 > button {
+		width: 40%;
+		align-self: start;
+	}
+}
