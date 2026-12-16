@@ -210,16 +210,253 @@ h2 {
 }
 
 .agenda {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	background-color: #66c4ec;
+	padding: 10px;
+	gap: 20px;
 }
 
 .agenda > p {
-    text-align: center;
+	text-align: center;
+	font-family: "Figtree";
+	width: 84%;
 }
 
+.agenda > h2 {
+	font-family: "Permanent Marker";
+	font-weight: 400;
+	font-size: 36px;
+}
+
+.dames {
+	min-width: 100%;
+}
+
+.nuages {
+	display: flex;
+	flex-direction: row;
+	justify-content: space-around;
+	width: 100%;
+	gap: 80px;
+	height: 10vh;
+}
+
+.nuage1 {
+	align-self: end;
+	width: 35%;
+}
+
+.nuage2 {
+	align-self: start;
+	width: 30%;
+}
+
+.tags {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	gap: 10px;
+	padding: 10px;
+	width: 100%;
+}
+
+.card1 {
+	display: flex;
+	flex-direction: column;
+	justify-self: center;
+	align-items: center;
+	gap: 8px;
+}
+
+.card2 {
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+}
+
+.tags > .card1 > li {
+	box-shadow: 5px 5px 0px 0px #00000059;
+	list-style: none;
+	padding: 10px 18px;
+	width: max-content;
+}
+
+.tags > .card2 > li {
+	box-shadow: 5px 5px 0px 0px #00000059;
+	list-style: none;
+	padding: 10px 18px;
+	width: max-content;
+}
+
+.tags > .boite > li {
+	box-shadow: 5px 5px 0px 0px #00000059;
+	list-style: none;
+	padding: 10px 18px;
+	margin-left: 10px;
+	width: max-content;
+}
+
+.tags > .card1 > .white > a {
+	color: white;
+}
+
+.tags > .card2 > .white > a {
+	color: white;
+}
+
+.tags > .card1 > li > a {
+	text-decoration: none;
+	color: #000000;
+	font-weight: 800;
+	font-family: "Figtree";
+	font-size: 17px;
+}
+
+.tags > .card2 > li > a {
+	text-decoration: none;
+	color: #000000;
+	font-weight: 800;
+	font-family: "Figtree";
+	font-size: 17px;
+}
+
+.tags > .card2 > .boite > li > a {
+	text-decoration: none;
+	color: #000000;
+	font-weight: 800;
+	font-family: "Figtree";
+	font-size: 17px;
+}
+
+.boite {
+	display: flex;
+	flex-direction: row;
+	gap: 10px;
+	justify-content: space-around;
+}
+
+.tags > .card2 > .boite > li {
+	box-shadow: 5px 5px 0px 0px #00000059;
+	list-style: none;
+	padding: 10px 18px;
+	font-weight: 800;
+	font-family: "Figtree";
+}
+
+.tags > .boite > li > a {
+	text-decoration: none;
+	color: #000000;
+}
+
+.yellow {
+	background-color: #feea0f;
+}
+
+.green {
+	background-color: #3fab6d;
+}
+
+.pink {
+	background-color: #f5b1b8;
+}
+
+.purple {
+	background-color: #4e366d;
+	align-self: center;
+}
+
+.red {
+	background-color: #eb5b5a;
+}
+
+.btn-decouvrir {
+	box-shadow: 5px 5px 0px 0px #00000059;
+	border: none;
+	padding: 13px 22px;
+	background-color: #ffffff;
+	color: #000000;
+	font-weight: 700;
+	font-family: "Figtree";
+}
+
+/* Tableau Artistes */
+.artistes {
+	background-color: #f5b1b8;
+	padding: 10px;
+}
+
+.artistes h2 {
+	font-family: "Figtree";
+	font-size: 30px;
+	justify-self: center;
+}
+
+.artistes > table {
+	width: 100%;
+	border: 2px solid #000000;
+	border-collapse: collapse;
+}
+
+.artistes > table > caption {
+	background-color: #000000;
+	color: #ffffff;
+	font-family: "Figtree";
+	font-size: 16px;
+	line-height: 24px;
+	letter-spacing: 1.5px;
+	font-weight: 700;
+	text-align: start;
+	padding: 8px;
+}
+
+.artistes > table > tbody > tr > td {
+	font-family: "Figtree";
+	font-size: 15px;
+	font-weight: 700;
+}
+
+.artistes > table > tbody > tr > td:nth-child(-n + 2) {
+	border-top: 1px solid #000000;
+	padding: 10px;
+}
+
+.artistes > table > tbody > tr > td:nth-child(-n + 1) {
+	border-right: 1px solid #000000;
+}
+
+.artistes > table > tbody > tr > #yellow {
+	background-color: #feea0f;
+}
+
+.artistes > table > tbody > tr > #black {
+	background-color: #000000;
+	color: white;
+}
+
+.artistes > table > tbody > tr > #green {
+	background-color: #3fab6d;
+}
+
+.artistes > table > tbody > tr > #pink {
+	background-color: #f5b1b8;
+}
+
+.artistes > table > tbody > tr > #purple {
+	background-color: #4e366d;
+	color: white;
+}
+
+.artistes > table > tbody > tr > #red {
+	background-color: #eb5b5a;
+}
+
+.artistes > table > tbody > .none > td {
+	border-top: none;
+}
 
 @media screen and (min-width: 768px) {
 	.boite1 > p {
@@ -248,6 +485,28 @@ h2 {
 
 	.visites {
 		padding: 40px;
+	}
+
+	.nuages {
+		height: 20vh;
+	}
+
+	.nuage1 {
+		align-self: start;
+		width: 30%;
+	}
+
+	.nuage2 {
+		align-self: end;
+		width: 30%;
+	}
+
+	.card1 {
+		flex-direction: row;
+	}
+
+	.card2 {
+		flex-direction: row;
 	}
 }
 
