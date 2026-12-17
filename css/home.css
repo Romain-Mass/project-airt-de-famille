@@ -1,648 +1,637 @@
 .accueil {
-	background-image: url(../assets/teaser_adf_5\ 1.png);
-	position: relative;
-	height: 70vh;
+  background-image: url(../assets/teaser_adf_5\ 1.png);
+  position: relative;
+  height: 70vh;
 }
 
 #video {
-	position: absolute;
-	object-fit: cover;
-	height: 100%;
-	min-width: 100%;
+  position: absolute;
+  object-fit: cover;
+  height: 100%;
+  min-width: 100%;
 }
 
 main > .damier {
-	width: 100%;
+  width: 100%;
 }
 
 h1 {
-	font-family: "Fitgree";
-	font-size: 32px;
+  font-family: 'Fitgree';
+  font-size: 32px;
 }
 
 h3 {
-	font-family: "Permanent Marker";
-	font-size: 30px;
-	font-weight: 400;
+  font-family: 'Permanent Marker';
+  font-size: 30px;
+  font-weight: 400;
 }
 
 .boite1 {
-	position: absolute;
-	color: white;
-	background-color: rgb(0 0 0 / 40%);
-	height: 100%;
-	display: flex;
-	flex-direction: column;
-	gap: 8px;
-	padding: 2px 16px;
+  position: absolute;
+  color: white;
+  background-color: rgb(0 0 0 / 40%);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 2px 16px;
 }
 
 .boite1 > button {
-	padding: 8px;
-	border: none;
-	background-color: black;
-	color: white;
-	margin-top: 24px;
-	width: 85%;
-	align-self: center;
+  padding: 8px;
+  border: none;
+  background-color: black;
+  color: white;
+  margin-top: 24px;
+  width: 85%;
+  align-self: center;
 }
 
 .visites {
-	padding: 10px;
-	background-color: #feea0f;
-	display: flex;
-	flex-direction: column;
-	gap: 30px;
+  padding: 10px;
+  background-color: #feea0f;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
 }
 
 h2 {
-	font-family: "Figtree";
-	font-size: 40px;
-	font-weight: 900;
+  font-family: 'Figtree';
+  font-size: 40px;
+  font-weight: 900;
 }
 
 .horaires {
-	display: flex;
-	flex-direction: column;
-	justify-content: center;
-	align-items: center;
-	font-family: "Figtree";
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Figtree';
 }
 
 #December {
-	width: 100%;
-	display: flex;
-	flex-direction: column;
-	gap: 20px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
 }
 
 #December > table {
-	width: 100%;
+  width: 100%;
 }
 
 #December > table > tr {
-	width: 100%;
+  width: 100%;
 }
 
 #December > table > tbody tr > th {
-	width: 45%;
-	text-align: start;
+  width: 45%;
+  text-align: start;
 }
 
 #December > table > tbody tr > td {
-	width: 45%;
-	text-align: end;
+  width: 45%;
+  text-align: end;
 }
 
 .scolaire {
-	width: 100%;
-	display: flex;
-	flex-direction: column;
-	gap: 20px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
 }
 
 .scolaire > table {
-	width: 100%;
+  width: 100%;
 }
 
 .scolaire > table > tr {
-	width: 100%;
+  width: 100%;
 }
 
 .scolaire > table > tbody tr > th {
-	width: 45%;
-	text-align: start;
+  width: 45%;
+  text-align: start;
 }
 
 .scolaire > table > tbody tr > td {
-	width: 45%;
-	text-align: end;
+  width: 45%;
+  text-align: end;
 }
 
 .rotate {
-	background-color: #000000;
-	color: white;
-	box-shadow: 5px 5px 0px 0px #00000059;
-	width: 50%;
-	transform: rotate(-2deg);
-	padding: 11px;
-	font-weight: 700;
-	font-family: "Figtree";
+  background-color: #000000;
+  color: white;
+  box-shadow: 5px 5px 0px 0px #00000059;
+  width: 50%;
+  transform: rotate(-2deg);
+  padding: 11px;
+  font-weight: 700;
+  font-family: 'Figtree';
 }
 
 .horaires > #December > table > caption {
-	background-color: #feea0f;
-	box-shadow: 0px 3px 3px 0px #000000;
-	color: #000000;
-	font-weight: 800;
-	width: max-content;
-	padding: 2px 12px;
-	margin-bottom: 20px;
+  background-color: #feea0f;
+  box-shadow: 0px 3px 3px 0px #000000;
+  color: #000000;
+  font-weight: 800;
+  width: max-content;
+  padding: 2px 12px;
+  margin-bottom: 20px;
 }
 
 .horaires > .scolaire > table > caption {
-	background-color: #3fab6d;
-	box-shadow: 0px 3px 3px 0px #000000;
-	font-weight: 800;
-	color: white;
-	width: max-content;
-	padding: 2px 12px;
-	margin-bottom: 20px;
+  background-color: #3fab6d;
+  box-shadow: 0px 3px 3px 0px #000000;
+  font-weight: 800;
+  color: white;
+  width: max-content;
+  padding: 2px 12px;
+  margin-bottom: 20px;
 }
 
 .horaires > #December > table > tbody > th {
-	width: 50%;
-	text-align: start;
+  width: 50%;
+  text-align: start;
 }
 
 .horaires > #December > table > tbody > td {
-	width: 50%;
-	text-align: end;
+  width: 50%;
+  text-align: end;
 }
 
 .infos {
-	display: flex;
-	flex-direction: column;
-	gap: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
 }
 
 .infos > .infs {
-	display: flex;
-	flex-direction: column;
-	gap: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
 }
 
 .infos > .infs > .texts {
-	font-weight: 700;
-	font-family: "Figtree";
+  font-weight: 700;
+  font-family: 'Figtree';
 }
 
 .infos > .infs > .texts > p {
-	font-weight: 400;
-	font-family: "Figtree";
+  font-weight: 400;
+  font-family: 'Figtree';
 }
 
 .infos > .infs > button {
-	width: max-content;
+  width: max-content;
 }
 
 .infos > button {
-	width: max-content;
-	height: max-content;
+  width: max-content;
+  height: max-content;
 }
 
 #btn-infs {
-	background-color: #000000;
-	color: white;
-	border: none;
-	padding: 13px 22px;
-	font-family: "Figtree";
-	font-weight: 700;
-	font-size: 15px;
-	line-height: 20px;
-	letter-spacing: 2px;
+  background-color: #000000;
+  color: white;
+  border: none;
+  padding: 13px 22px;
+  font-family: 'Figtree';
+  font-weight: 700;
+  font-size: 15px;
+  line-height: 20px;
+  letter-spacing: 2px;
 }
 
 .boite-head {
-	display: flex;
-	flex-direction: column;
-	gap: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
 }
 
 .agenda {
-	display: flex;
-	flex-direction: column;
-	justify-content: center;
-	align-items: center;
-	background-color: #66c4ec;
-	padding: 10px;
-	gap: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #66c4ec;
+  padding: 10px;
+  gap: 20px;
 }
 
 .agenda > p {
-	text-align: center;
-	font-family: "Figtree";
-	width: 84%;
+  text-align: center;
+  font-family: 'Figtree';
+  width: 84%;
 }
 
 .agenda > h2 {
-	font-family: "Permanent Marker";
-	font-weight: 400;
-	font-size: 36px;
+  font-family: 'Permanent Marker';
+  font-weight: 400;
+  font-size: 36px;
 }
 
 .dames {
-	min-width: 100%;
+  min-width: 100%;
 }
 
 .nuages {
-	display: flex;
-	flex-direction: row;
-	justify-content: space-around;
-	width: 100%;
-	gap: 80px;
-	height: 10vh;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  width: 100%;
+  gap: 80px;
+  height: 10vh;
 }
 
 .nuage1 {
-	align-self: end;
-	width: 35%;
+  align-self: end;
+  width: 35%;
 }
 
 .nuage2 {
-	align-self: start;
-	width: 30%;
+  align-self: start;
+  width: 30%;
 }
 
 .tags {
-	display: flex;
-	flex-direction: column;
-	justify-content: center;
-	align-items: center;
-	gap: 10px;
-	padding: 10px;
-	width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  padding: 10px;
+  width: 100%;
 }
 
 .card1 {
-	display: flex;
-	flex-direction: column;
-	justify-self: center;
-	align-items: center;
-	gap: 8px;
+  display: flex;
+  flex-direction: column;
+  justify-self: center;
+  align-items: center;
+  gap: 8px;
 }
 
 .card2 {
-	display: flex;
-	flex-direction: column;
-	gap: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
 }
 
 .tags > .card1 > li {
-	box-shadow: 5px 5px 0px 0px #00000059;
-	list-style: none;
-	padding: 10px 18px;
-	width: max-content;
+  box-shadow: 5px 5px 0px 0px #00000059;
+  list-style: none;
+  padding: 10px 18px;
+  width: max-content;
 }
 
 .tags > .card2 > li {
-	box-shadow: 5px 5px 0px 0px #00000059;
-	list-style: none;
-	padding: 10px 18px;
-	width: max-content;
+  box-shadow: 5px 5px 0px 0px #00000059;
+  list-style: none;
+  padding: 10px 18px;
+  width: max-content;
 }
 
 .tags > .boite > li {
-	box-shadow: 5px 5px 0px 0px #00000059;
-	list-style: none;
-	padding: 10px 18px;
-	margin-left: 10px;
-	width: max-content;
+  box-shadow: 5px 5px 0px 0px #00000059;
+  list-style: none;
+  padding: 10px 18px;
+  margin-left: 10px;
+  width: max-content;
 }
 
 .tags > .card1 > .white > a {
-	color: white;
+  color: white;
 }
 
 .tags > .card2 > .white > a {
-	color: white;
+  color: white;
 }
 
 .tags > .card1 > li > a {
-	text-decoration: none;
-	color: #000000;
-	font-weight: 800;
-	font-family: "Figtree";
-	font-size: 17px;
+  text-decoration: none;
+  color: #000000;
+  font-weight: 800;
+  font-family: 'Figtree';
+  font-size: 17px;
 }
 
 .tags > .card2 > li > a {
-	text-decoration: none;
-	color: #000000;
-	font-weight: 800;
-	font-family: "Figtree";
-	font-size: 17px;
+  text-decoration: none;
+  color: #000000;
+  font-weight: 800;
+  font-family: 'Figtree';
+  font-size: 17px;
 }
 
 .tags > .card2 > .boite > li > a {
-	text-decoration: none;
-	color: #000000;
-	font-weight: 800;
-	font-family: "Figtree";
-	font-size: 17px;
+  text-decoration: none;
+  color: #000000;
+  font-weight: 800;
+  font-family: 'Figtree';
+  font-size: 17px;
 }
 
 .boite {
-	display: flex;
-	flex-direction: row;
-	gap: 10px;
-	justify-content: space-around;
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  justify-content: space-around;
 }
 
 .tags > .card2 > .boite > li {
-	box-shadow: 5px 5px 0px 0px #00000059;
-	list-style: none;
-	padding: 10px 18px;
-	font-weight: 800;
-	font-family: "Figtree";
+  box-shadow: 5px 5px 0px 0px #00000059;
+  list-style: none;
+  padding: 10px 18px;
+  font-weight: 800;
+  font-family: 'Figtree';
 }
 
 .tags > .boite > li > a {
-	text-decoration: none;
-	color: #000000;
+  text-decoration: none;
+  color: #000000;
 }
 
 .yellow {
-	background-color: #feea0f;
+  background-color: #feea0f;
 }
 
 .green {
-	background-color: #3fab6d;
+  background-color: #3fab6d;
 }
 
 .pink {
-	background-color: #f5b1b8;
+  background-color: #f5b1b8;
 }
 
 .purple {
-	background-color: #4e366d;
-	align-self: center;
+  background-color: #4e366d;
+  align-self: center;
 }
 
 .red {
-	background-color: #eb5b5a;
+  background-color: #eb5b5a;
 }
 
 .btn-decouvrir {
-	box-shadow: 5px 5px 0px 0px #00000059;
-	border: none;
-	padding: 13px 22px;
-	background-color: #ffffff;
-	color: #000000;
-	font-weight: 700;
-	font-family: "Figtree";
+  box-shadow: 5px 5px 0px 0px #00000059;
+  border: none;
+  padding: 13px 22px;
+  background-color: #ffffff;
+  color: #000000;
+  font-weight: 700;
+  font-family: 'Figtree';
 }
 
 .artistes {
-	background-color: #f5b1b8;
-	padding: 20px 10px;
+  background-color: #f5b1b8;
+  padding: 20px 10px;
 }
 
 .artistes h2 {
-	font-family: "Figtree";
-	font-size: 30px;
-	text-align: center;
-	margin-bottom: 20px;
+  font-family: 'Figtree';
+  font-size: 30px;
+  text-align: center;
+  margin-bottom: 20px;
 }
 
 .artistes table {
-	width: 100%;
-	border: 2px solid #000000;
-	border-collapse: collapse;
-	display: grid;
-	grid-template-columns: repeat(2, 1fr);
+  width: 100%;
+  border: 2px solid #000000;
+  border-collapse: collapse;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
 }
 
 .artistes table caption {
-	grid-column: 1 / -1;
-	background-color: #000000;
-	color: #ffffff;
-	font-family: "Figtree";
-	font-size: 16px;
-	line-height: 24px;
-	letter-spacing: 1.5px;
-	font-weight: 700;
-	text-align: start;
-	padding: 8px;
+  grid-column: 1 / -1;
+  background-color: #000000;
+  color: #ffffff;
+  font-family: 'Figtree';
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 1.5px;
+  font-weight: 700;
+  text-align: start;
+  padding: 8px;
 }
 
 .artistes tbody,
 .artistes tr {
-	display: contents;
+  display: contents;
 }
 
 .artistes td {
-	font-family: "Figtree";
-	font-size: 15px;
-	font-weight: 700;
-	padding: 10px 6px;
-	border-top: 1px solid #000000;
-	border-right: 1px solid #000000;
-	overflow-wrap: anywhere;
+  font-family: 'Figtree';
+  font-size: 15px;
+  font-weight: 700;
+  padding: 10px 6px;
+  border-top: 1px solid #000000;
+  border-right: 1px solid #000000;
+  overflow-wrap: anywhere;
 }
 
 .artistes .yellow {
-	background-color: #feea0f;
+  background-color: #feea0f;
 }
 
 .artistes .black {
-	background-color: #000000;
-	color: white;
+  background-color: #000000;
+  color: white;
 }
 
 .artistes .green {
-	background-color: #3fab6d;
+  background-color: #3fab6d;
 }
 
 .artistes .pink {
-	background-color: #f5b1b8;
+  background-color: #f5b1b8;
 }
 
 .artistes .purple {
-	background-color: #4e366d;
-	color: white;
+  background-color: #4e366d;
+  color: white;
 }
 
 .artistes .red {
-	background-color: #eb5b5a;
+  background-color: #eb5b5a;
 }
 
 .festival {
-	display: flex;
-	flex-direction: column;
-	gap: 10px;
-	padding: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 15px;
 }
 
 .festival > .fest {
-	width: 100%;
+  width: 100%;
 }
 
 .boite-festiv {
-	display: flex;
-	flex-direction: column;
-	gap: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
 }
 
 .boite-festiv > p {
-	font-family: "Figtree";
+  font-family: 'Figtree';
 }
 
 .boite-festiv > .text1 {
-	width: 95%;
-	font-weight: 400;
+  width: 95%;
+  font-weight: 400;
 }
 
 .boite-festiv > .text1 > strong {
-	font-weight: 700;
-}
-
-.festiv-btn {
-	background-color: #feea0f;
-	color: #000000;
-	font-family: "Figtree";
-	font-weight: 700;
-	font-size: 15px;
-	border: none;
-	padding: 13px 22px;
-	width: max-content;
+  font-weight: 700;
 }
 
 @media screen and (min-width: 768px) {
-	.boite1 > p {
-		width: 83%;
-	}
+  .boite1 > p {
+    width: 83%;
+  }
 
-	h3 {
-		width: 43%;
-	}
+  h3 {
+    width: 43%;
+  }
 
-	.boite1 > button {
-		width: 40%;
-		align-self: start;
-	}
+  .boite1 > button {
+    width: 40%;
+    align-self: start;
+  }
 
-	.horaires {
-		flex-direction: row;
-		align-items: baseline;
-		gap: 30px;
-		padding: 20px;
-	}
+  .horaires {
+    flex-direction: row;
+    align-items: baseline;
+    gap: 30px;
+    padding: 20px;
+  }
 
-	.rotate {
-		width: 40%;
-	}
+  .rotate {
+    width: 40%;
+  }
 
-	.visites {
-		padding: 40px;
-	}
+  .visites {
+    padding: 40px;
+  }
 
-	.nuages {
-		height: 20vh;
-	}
+  .nuages {
+    height: 20vh;
+  }
 
-	.nuage1 {
-		align-self: start;
-		width: 30%;
-	}
+  .nuage1 {
+    align-self: start;
+    width: 30%;
+  }
 
-	.nuage2 {
-		align-self: end;
-		width: 30%;
-	}
+  .nuage2 {
+    align-self: end;
+    width: 30%;
+  }
 
-	.card1 {
-		flex-direction: row;
-	}
+  .card1 {
+    flex-direction: row;
+  }
 
-	.card2 {
-		flex-direction: row;
-	}
+  .card2 {
+    flex-direction: row;
+  }
 
-	.artistes {
-		padding: 40px;
-	}
+  .artistes {
+    padding: 40px;
+  }
 
-	.artistes h2 {
-		font-size: 30px;
-		margin-bottom: 20px;
-	}
+  .artistes h2 {
+    font-size: 30px;
+    margin-bottom: 20px;
+  }
 
-	.artistes table {
-		grid-template-columns: repeat(3, 1fr);
-	}
+  .artistes table {
+    grid-template-columns: repeat(3, 1fr);
+  }
 
-	.artistes td {
-		font-size: 15px;
-		padding: 10px;
-	}
+  .artistes td {
+    font-size: 15px;
+    padding: 10px;
+  }
 
-	.festival > .fest {
-		height: 100vh;
-	}
+  .festival > .fest {
+    height: 100vh;
+  }
 
-	.boite-festiv {
-		display: flex;
-		flex-direction: column;
-		align-self: center;
-		gap: 15px;
-		margin-left: 43px;
-	}
+  .boite-festiv {
+    display: flex;
+    flex-direction: column;
+    align-self: center;
+    gap: 15px;
+    margin-left: 43px;
+  }
 }
 
 @media screen and (min-width: 1000px) {
-	.boite1 {
-		gap: 12px;
-		padding: 48px 86px;
-	}
+  .boite1 {
+    gap: 12px;
+    padding: 48px 86px;
+  }
 
-	.boite-horaires {
-		display: flex;
-		flex-direction: row;
-		justify-content: center;
-		align-items: center;
-		gap: 20px;
-	}
+  .boite-horaires {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+  }
 
-	h3 {
-		width: 100%;
-	}
+  h3 {
+    width: 100%;
+  }
 
-	h2 {
-		font-size: 72px;
-		line-height: 1;
-	}
+  h2 {
+    font-size: 72px;
+    line-height: 1;
+  }
 
-	.rotate {
-		width: max-content;
-	}
+  .rotate {
+    width: max-content;
+  }
 
-	.infos {
-		flex-direction: row;
-		justify-content: space-around;
-	}
+  .infos {
+    flex-direction: row;
+    justify-content: space-around;
+  }
 
-	.infos > button {
-		align-self: end;
-	}
+  .infos > button {
+    align-self: end;
+  }
 
-	.visites {
-		padding: 60px;
-	}
+  .visites {
+    padding: 60px;
+  }
 
-	.artistes {
-		padding: 60px 10%;
-	}
+  .artistes {
+    padding: 60px 10%;
+  }
 
-	.artistes h2 {
-		font-size: 30px;
-		margin-bottom: 20px;
-	}
+  .artistes h2 {
+    font-size: 30px;
+    margin-bottom: 20px;
+  }
 
-	.artistes table {
-		grid-template-columns: repeat(4, 1fr);
-	}
+  .artistes table {
+    grid-template-columns: repeat(4, 1fr);
+  }
 
-	.artistes td {
-		font-size: 15px;
-		padding: 10px;
-	}
+  .artistes td {
+    font-size: 15px;
+    padding: 10px;
+  }
 
-	.festival {
-		flex-direction: row;
-	}
+  .festival {
+    flex-direction: row;
+  }
 
-	.festival > .fest {
-		height: 70vh;
-	}
+  .festival > .fest {
+    height: 70vh;
+  }
 }

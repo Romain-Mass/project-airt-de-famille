@@ -1,171 +1,278 @@
-@import url("https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Figtree:ital,wght@0,300..900;1,300..900&family=Geist:ital,wght@0,100..900;1,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=League+Spartan:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
-@import url("https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Figtree:ital,wght@0,300..900;1,300..900&family=Geist:ital,wght@0,100..900;1,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=League+Spartan:wght@100..900&family=Permanent+Marker&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Figtree:ital,wght@0,300..900;1,300..900&family=Geist:ital,wght@0,100..900;1,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=League+Spartan:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Figtree:ital,wght@0,300..900;1,300..900&family=Geist:ital,wght@0,100..900;1,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=League+Spartan:wght@100..900&family=Permanent+Marker&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
 
 :root {
-	--couleur-tarifs: #feea0f;
-	--couleur-black: #000000;
-	--couleur-text1: white;
-	--btn-arts: #3fab6d;
+  --couleur-tarifs: #feea0f;
+  --couleur-black: #000000;
+  --couleur-text1: white;
+  --btn-arts: #3fab6d;
 }
 
 img {
-	max-width: 100%;
+  max-width: 100%;
 }
 
 header {
-	display: flex;
-	justify-content: space-between;
+  display: flex;
+  justify-content: space-between;
 }
 
 .li-nav {
-	display: none;
-	list-style: none;
+  display: none;
+  list-style: none;
 }
 
 .btn-burger {
-	background-color: var(--couleur-black);
-	border: none;
-	width: 17%;
-	display: flex;
-	align-items: center;
-	justify-content: center;
-	padding: 16px;
+  background-color: var(--couleur-black);
+  border: none;
+  width: 17%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
 }
 
 .btn-billets > a {
-	text-decoration: none;
-	color: var(--couleur-text1);
-	background-color: var(--couleur-black);
-	padding: 8px 26px;
+  text-decoration: none;
+  color: var(--couleur-text1);
+  background-color: var(--couleur-black);
+  padding: 8px 26px;
 }
 
 /* Footer */
 
 footer {
-	display: flex;
-	flex-direction: column;
-	gap: 20px;
-	background-color: #000000;
-	padding: 22px;
-	color: white;
-	font-family: "Figtree";
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  background-color: #000000;
+  padding: 35px;
+  color: white;
+  font-family: 'Figtree';
 }
 
 .footer-news {
-	display: flex;
-	flex-direction: column;
-	gap: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
 }
 
 .footer-news > .title-foot {
-	color: white;
-	font-family: "Figtree";
-	font-weight: 900;
-	font-size: 32px;
-	line-height: 32px;
+  color: white;
+  font-family: 'Figtree';
+  font-weight: 900;
+  font-size: 32px;
+  line-height: 32px;
 }
 
 .footer-news > .tet {
-	font-family: "Figtree";
-	font-weight: 700;
-	font-size: 13px;
+  font-family: 'Figtree';
+  font-weight: 700;
+  font-size: 13px;
 }
 
 .footer-news > .news > form {
-	display: flex;
-	flex-direction: column;
-	gap: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
 }
 
 .footer-news > .news > form > label > #email {
-	border: none;
-	width: 100%;
-	background-color: #000000;
-	border-bottom: 1px solid white;
-	padding: 10px 10px;
-	font-weight: 400;
-	color: white;
+  border: none;
+  width: 100%;
+  background-color: #000000;
+  border-bottom: 1px solid white;
+  padding: 10px 10px;
+  font-weight: 400;
+  color: white;
 }
 
 #email::placeholder {
-	color: white;
+  color: white;
 }
 
 .newsletters {
-	display: flex;
-	flex-direction: row;
-	gap: 10px;
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
 }
 
 .newsletters > input {
-	align-self: start;
+  align-self: start;
 }
 
 .news > form > .btn-fest {
-	width: 100%;
+  width: 100%;
 }
 
 .second div > ul > li {
-	list-style: none;
+  list-style: none;
+  width: max-content;
+  margin-left: -40px;
 }
 
 .second div > ul > li > a {
-	color: white;
-	text-decoration: none;
+  color: white;
+  text-decoration: none;
 }
 
-.footer-right .etre > ul > li {
-	list-style: none;
+.footer-right {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
 }
 
-.footer-right > .etre > ul > li > a {
-	color: white;
-	text-decoration: none;
+.footer-right > .right2 > .etre > ul > li {
+  list-style: none;
+  width: 60%;
+  margin-left: -40px;
+}
+
+.footer-right > .right2 > .etre > ul > li > a {
+  color: white;
+  text-decoration: none;
 }
 
 .footer-right > .btns {
-	display: flex;
-	flex-direction: column;
-	gap: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
 }
 
 .footer-right > .btns .lang {
-	width: max-content;
-	background-color: #000000;
-	border: 1px solid var(--color-blanc, #ffffff);
-	color: white;
+  background-color: #000000;
+  border: 1px solid var(--color-blanc, #ffffff);
+  color: white;
+  padding: 10px;
 }
 
 .footer-right > .btns > .langs {
-	display: flex;
-	flex-direction: row;
-	gap: 10px;
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
 }
 
 .footer-right > .btns > .press {
-	padding: 13x 22px;
+  padding: 13px 25px;
+}
+
+.festiv-btn {
+  background-color: #feea0f;
+  color: #000000;
+  font-family: 'Figtree';
+  font-weight: 700;
+  font-size: 15px;
+  border: none;
+  padding: 13px 22px;
+  width: max-content;
+}
+
+.btn-contact {
+  width: 70%;
+}
+
+.mentions {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.mentions > .mention-left {
+  display: flex;
+  flex-direction: row;
+  /* justify-content: space-between; */
+  gap: 30px;
+}
+
+.mentions > .mention-left p {
+  font-size: 13px;
+}
+
+.mentions p {
+  font-size: 13px;
 }
 
 @media screen and (min-width: 768px) {
-	nav {
-		display: flex;
-		justify-content: center;
-		align-items: center;
-		width: 40%;
-	}
+  nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 40%;
+  }
 
-	nav > ul {
-		display: flex;
+  nav > ul {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 30px;
+  }
+
+  .li-nav {
+    display: flex;
+  }
+
+  .btn-burger {
+    display: none;
+  }
+
+  .right2 {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    padding: 20px;
+  }
+
+  .second {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+  }
+
+  .right2,
+  .second {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    gap: 58px;
+  }
+
+  .news > form > .btn-fest {
+    width: 45%;
+  }
+}
+
+@media screen and (min-width: 1000px) {
+  .news > form > .btn-fest {
+    width: 40%;
+  }
+
+  .right {
+    display: flex;
+  }
+
+  .second {
+    flex-direction: column;
+  }
+
+  .footer-right {
+    flex-direction: row;
+  }
+
+  .footer-news {
+    width: 50%;
+  }
+
+  .footer-news > .news > form > label > #email {
+    width: 50%;
+  }
+
+  .btns {
+    margin-right: 60px;
+    margin-left: -90px;
+  }
+
+	.mentions {
 		flex-direction: row;
-		align-items: center;
-		gap: 30px;
-	}
-
-	.li-nav {
-		display: flex;
-	}
-
-	.btn-burger {
-		display: none;
+		justify-content: space-between;
 	}
 }
