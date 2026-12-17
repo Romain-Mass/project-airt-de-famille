@@ -383,25 +383,28 @@ h2 {
 	font-family: "Figtree";
 }
 
-/* Tableau Artistes */
 .artistes {
 	background-color: #f5b1b8;
-	padding: 10px;
+	padding: 20px 10px;
 }
 
 .artistes h2 {
 	font-family: "Figtree";
 	font-size: 30px;
-	justify-self: center;
+	text-align: center;
+	margin-bottom: 20px;
 }
 
-.artistes > table {
+.artistes table {
 	width: 100%;
 	border: 2px solid #000000;
 	border-collapse: collapse;
+	display: grid;
+	grid-template-columns: repeat(2, 1fr);
 }
 
-.artistes > table > caption {
+.artistes table caption {
+	grid-column: 1 / -1;
 	background-color: #000000;
 	color: #ffffff;
 	font-family: "Figtree";
@@ -413,49 +416,86 @@ h2 {
 	padding: 8px;
 }
 
-.artistes > table > tbody > tr > td {
+.artistes tbody,
+.artistes tr {
+	display: contents;
+}
+
+.artistes td {
 	font-family: "Figtree";
 	font-size: 15px;
 	font-weight: 700;
-}
-
-.artistes > table > tbody > tr > td:nth-child(-n + 2) {
+	padding: 10px 6px;
 	border-top: 1px solid #000000;
-	padding: 10px;
-}
-
-.artistes > table > tbody > tr > td:nth-child(-n + 1) {
 	border-right: 1px solid #000000;
+	overflow-wrap: anywhere;
 }
 
-.artistes > table > tbody > tr > #yellow {
+.artistes .yellow {
 	background-color: #feea0f;
 }
 
-.artistes > table > tbody > tr > #black {
+.artistes .black {
 	background-color: #000000;
 	color: white;
 }
 
-.artistes > table > tbody > tr > #green {
+.artistes .green {
 	background-color: #3fab6d;
 }
 
-.artistes > table > tbody > tr > #pink {
+.artistes .pink {
 	background-color: #f5b1b8;
 }
 
-.artistes > table > tbody > tr > #purple {
+.artistes .purple {
 	background-color: #4e366d;
 	color: white;
 }
 
-.artistes > table > tbody > tr > #red {
+.artistes .red {
 	background-color: #eb5b5a;
 }
 
-.artistes > table > tbody > .none > td {
-	border-top: none;
+.festival {
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+	padding: 15px;
+}
+
+.festival > .fest {
+	width: 100%;
+}
+
+.boite-festiv {
+	display: flex;
+	flex-direction: column;
+	gap: 15px;
+}
+
+.boite-festiv > p {
+	font-family: "Figtree";
+}
+
+.boite-festiv > .text1 {
+	width: 95%;
+	font-weight: 400;
+}
+
+.boite-festiv > .text1 > strong {
+	font-weight: 700;
+}
+
+.festiv-btn {
+	background-color: #feea0f;
+	color: #000000;
+	font-family: "Figtree";
+	font-weight: 700;
+	font-size: 15px;
+	border: none;
+	padding: 13px 22px;
+	width: max-content;
 }
 
 @media screen and (min-width: 768px) {
@@ -508,6 +548,36 @@ h2 {
 	.card2 {
 		flex-direction: row;
 	}
+
+	.artistes {
+		padding: 40px;
+	}
+
+	.artistes h2 {
+		font-size: 30px;
+		margin-bottom: 20px;
+	}
+
+	.artistes table {
+		grid-template-columns: repeat(3, 1fr);
+	}
+
+	.artistes td {
+		font-size: 15px;
+		padding: 10px;
+	}
+
+	.festival > .fest {
+		height: 100vh;
+	}
+
+	.boite-festiv {
+		display: flex;
+		flex-direction: column;
+		align-self: center;
+		gap: 15px;
+		margin-left: 43px;
+	}
 }
 
 @media screen and (min-width: 1000px) {
@@ -548,5 +618,31 @@ h2 {
 
 	.visites {
 		padding: 60px;
+	}
+
+	.artistes {
+		padding: 60px 10%;
+	}
+
+	.artistes h2 {
+		font-size: 30px;
+		margin-bottom: 20px;
+	}
+
+	.artistes table {
+		grid-template-columns: repeat(4, 1fr);
+	}
+
+	.artistes td {
+		font-size: 15px;
+		padding: 10px;
+	}
+
+	.festival {
+		flex-direction: row;
+	}
+
+	.festival > .fest {
+		height: 70vh;
 	}
 }
