@@ -12,6 +12,10 @@ img {
   max-width: 100%;
 }
 
+main > .damier {
+  width: 100%;
+}
+
 header {
   display: flex;
   justify-content: space-between;
@@ -271,8 +275,8 @@ footer {
     margin-left: -90px;
   }
 
-	.mentions {
-		flex-direction: row;
-		justify-content: space-between;
-	}
+  .mentions {
+    flex-direction: row;
+    justify-content: space-between;
+  }
 }
