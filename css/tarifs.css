@@ -1,3 +1,7 @@
+* {
+  font-family: 'Figtree';
+}
+
 h1 {
   font-family: 'Permanent Marker';
   font-weight: 400;
@@ -10,11 +14,12 @@ h1 {
   flex-direction: column;
   justify-content: center;
   align-items: center;
+  gap: 10px;
+  padding: 10px;
 }
 
 .tarifs > p {
   text-align: center;
-  width: 80%;
 }
 
 .tarifs > h2 {
@@ -27,21 +32,31 @@ h1 {
   display: flex;
   flex-direction: column;
   gap: 15px;
-  padding: 10px;
+  width: 100%;
 }
 
 .faqs details {
   border: 2px solid #000000;
   display: flex;
   flex-direction: column;
-  padding: 3px;
+  padding: 10px;
   gap: 10px;
-  font-family: 'Figtree';
 }
 
 .faqs > details > .boite-faq {
   display: flex;
   flex-direction: column;
+  gap: 10px;
+}
+
+.faqs > details > .boite-faq > a {
+  color: #000000;
+  text-decoration: none;
+  font-family: 'Figtree';
+  font-weight: 700;
+  font-size: 15px;
+  letter-spacing: 2px;
+  line-height: 20px;
 }
 
 .faqs > details:nth-child(1) {
@@ -54,6 +69,85 @@ h1 {
 
 .faqs > details > summary {
   font-size: 22px;
-  width: 50%;
   font-weight: 500;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  width: 100%;
+  justify-content: space-between;
+}
+
+.summary {
+  width: 50%;
+}
+
+.boite > .spoiler {
+  background-color: white;
+  border: 2px solid #000000;
+  width: 30px;
+  height: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Quand le spoiler est fermé */
+.boite > .spoiler::before {
+  content: '+';
+}
+
+/* Quand le spoiler est ouvert */
+details[open] .boite > .spoiler::before {
+  content: '-';
+}
+
+.faqs > details > summary > .summary > p {
+  font-size: 11px;
+  background-color: #000000;
+  color: white;
+  width: max-content;
+  padding: 4px 8px;
+}
+
+.faqs > details > summary > .boite > h3 {
+  font-size: 48px;
+  font-weight: 800;
+}
+
+.faqs > details > summary > .boite > .prix > h3 {
+  font-size: 48px;
+  font-weight: 800;
+}
+
+.faqs > details > summary > .boite > .prix > .not {
+  font-size: 16px;
+  font-weight: 400;
+  text-decoration: line-through;
+  justify-self: end;
+}
+
+.faqs > details > summary > .boite {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 10px;
+}
+
+.reserv {
+  background-color: #feea0f;
+  padding: 20px;
+}
+
+.reserv > h3 {
+  font-family: 'Permanent Marker';
+  font-weight: 400;
+  font-size: 30px;
+}
+
+@media screen and (min-width: 768px) {
+  .tarifs {
+    flex-direction: column;
+    gap: 20px;
+    padding: 30px;
+  }
 }
