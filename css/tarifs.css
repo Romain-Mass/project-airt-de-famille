@@ -136,6 +136,9 @@ details[open] .boite > .spoiler::before {
 .reserv {
   background-color: #feea0f;
   padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
 }
 
 .reserv > h3 {
@@ -158,6 +161,20 @@ details[open] .boite > .spoiler::before {
 
 .reserv > form > fieldset {
   border: none;
+  display: flex;
+  flex-direction: column;
+}
+
+.boite-choix {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.boite-choix > .dates {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
 }
 
 .reserv > form > fieldset > legend {
@@ -172,22 +189,156 @@ details[open] .boite > .spoiler::before {
   gap: 10px;
 }
 
-.reserv > form > fieldset > .boite-choix > .choix > .chois:nth-child(1) {
-  background-color: #feea0f;
-}
-
 .reserv > form > fieldset > .boite-choix > .choix > .chois {
   display: flex;
   flex-direction: row;
   align-items: center;
-  width: 90%;
+  width: 100%;
   gap: 15px;
+  padding: 14px 16px;
   border: 2px solid var(--color-noir, #000000);
+}
+
+form input,
+.select {
+  border: 2px solid var(--color-noir, #000000);
+  padding: 14px 16px;
+}
+
+form .select {
+  box-shadow: 0px 4px 0px 0px #feea0f;
+}
+
+select {
+  border: none;
+  background: none;
+  align-self: start;
+}
+
+input[type='radio'] {
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border: 2px solid black;
+  border-radius: 50%;
+  background-color: white;
+}
+
+input[type='radio']:checked {
+  border: 6px solid black;
+  background-color: white;
+}
+
+.chois:has(input[type='radio']:checked) {
+  background-color: #feea0f;
 }
 
 form > fieldset > .boite-choix > .dates > label {
   display: flex;
   flex-direction: column;
+}
+
+form > fieldset > .boite-choix > .dates > label:nth-child(2) {
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 19px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+form > fieldset > .boite-choix > .dates > label:nth-child(2) > .help {
+  font-size: 12px;
+}
+
+form > .cases {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+form > .cases > .case {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+}
+
+form > .cases > .case > input {
+  align-self: start;
+}
+
+.total {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 5px;
+}
+
+.billets {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.names {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.other {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.cos {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.other > label > .invalid {
+  content: '';
+}
+
+.invalid:has(input:invalid) {
+  content: 'Error';
+  color: red;
+}
+
+.submit {
+  background-color: #000000;
+  color: white;
+  border: none;
+  padding: 13px 22px;
+  align-self: start;
+}
+
+.billets > label {
+  display: flex;
+  flex-direction: column;
+}
+
+.names > label {
+  display: flex;
+  flex-direction: column;
+}
+
+.other > label {
+  display: flex;
+  flex-direction: column;
+}
+
+.reserver {
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.reservs {
+  border-top: 1px solid var(--color-noir, #000000);
 }
 
 @media screen and (min-width: 768px) {
@@ -196,4 +347,53 @@ form > fieldset > .boite-choix > .dates > label {
     gap: 20px;
     padding: 30px;
   }
+
+  .reserv > form > fieldset > .boite-choix > .choix {
+    display: flex;
+    flex-direction: row;
+  }
+
+  .reserv > form > fieldset > .boite-choix > .dates {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+  }
+
+  .reserv > form > fieldset > .boite-choix > .dates > label {
+    width: 50%;
+  }
+
+  .billets {
+    flex-direction: row;
+    align-items: end;
+  }
+
+  .billets > label {
+    width: 31%;
+  }
+
+  .names {
+    flex-direction: row;
+  }
+
+  .names > label {
+    width: 50%;
+  }
+
+  .other {
+    flex-direction: row;
+  }
+
+  .other > label {
+    width: 50%;
+  }
+
+  .reserver {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+  }
+}
+
+@media screen and (min-width: 1000px) {
 }

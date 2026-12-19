@@ -137,16 +137,16 @@
             <div class="boite-choix">
               <div class="choix">
                 <div class="chois choix1">
-                  <input type="radio" checked name="" id="" />
-                  <h3>Billet Expo – avec créneau</h3>
+                  <input type="radio" checked name="formule" id="radio" />
+                  <h5>Billet Expo – avec créneau</h5>
                 </div>
                 <div class="chois choix2">
-                  <input type="radio" name="" id="" />
-                  <h3>Billet Expo – non daté</h3>
+                  <input type="radio" name="formule" id="radio" />
+                  <h5>Billet Expo – non daté</h5>
                 </div>
                 <div class="chois choix3">
-                  <input type="radio" name="" id="" />
-                  <h3>Vendredi prix mini</h3>
+                  <input type="radio" name="formule" id="radio" />
+                  <h5>Vendredi prix mini</h5>
                 </div>
               </div>
               <div class="dates">
@@ -161,16 +161,18 @@
                 </label>
                 <label for="heures">
                   Crénau horaire *
-                  <select name="heures" id="heures" required>
-                    <option value="">10h00-11h00</option>
-                    <option value="">11h00-12h00</option>
-                    <option value="" selected>14h00-15h00</option>
-                    <option value="">15h00-16h00</option>
-                    <option value="">16h00-17h00</option>
-                    <option value="">17h00-18h00</option>
-                    <option value="">18h00-19h00</option>
-                    <option value="">19h00-20h00</option>
-                  </select>
+                  <div class="select">
+                    <select name="heures" id="heures" required>
+                      <option value="">10h00-11h00</option>
+                      <option value="">11h00-12h00</option>
+                      <option value="" selected>14h00-15h00</option>
+                      <option value="">15h00-16h00</option>
+                      <option value="">16h00-17h00</option>
+                      <option value="">17h00-18h00</option>
+                      <option value="">18h00-19h00</option>
+                      <option value="">19h00-20h00</option>
+                    </select>
+                  </div>
                   <p class="help">
                     Coupe-file : présentez-vous à l’heure choisie.
                   </p>
@@ -197,51 +199,54 @@
           </fieldset>
           <fieldset>
             <legend>3. Vos coordonnées</legend>
-            <div class="names">
-              <label>
-                Nom *
-                <input type="text" placeholder="Dupont" required />
-              </label>
-              <label>
-                Prenom *
-                <input type="text" placeholder="Marie" required />
-              </label>
-            </div>
-            <div class="other">
-              <label for="email">
-                Adress e-mail *
-                <input
-                  type="email"
-                  id="email"
-                  placeholder="marie.dupont@"
-                  required
-                />
-              </label>
-              <label>
-                Téléphone (facultatif)
-                <input type="tel" name="" id="" />
-              </label>
+            <div class="cos">
+              <div class="names">
+                <label for="name">
+                  Nom *
+                  <input type="text" placeholder="Dupont" required />
+                </label>
+                <label for="prenom">
+                  Prenom *
+                  <input type="text" id="prenom" placeholder="Marie" required />
+                </label>
+              </div>
+              <div class="other">
+                <label for="email">
+                  Adress e-mail *
+                  <input id="mail" placeholder="marie.dupont@" required />
+                  <p class="invalid"></p>
+                </label>
+                <label for="tel">
+                  Téléphone (facultatif)
+                  <input
+                    type="tel"
+                    name="tel"
+                    id="tel"
+                    placeholder="06 12 34 56 78"
+                  />
+                </label>
+              </div>
             </div>
           </fieldset>
           <div class="cases">
-            <div class="case1">
-              <input type="checkbox" name="" id="" checked />
+            <div class="case case1">
+              <input type="checkbox" checked />
               <p>J’accepte les conditions générales de vente *</p>
             </div>
-            <div class="case2">
-              <input type="checkbox" name="" id="" />
+            <div class="case case2">
+              <input type="checkbox" />
               <p>
                 Je souhaite recevoir la newsletter AiRT DE FAMILLE et les
                 actualités d’omart
               </p>
             </div>
           </div>
-          <div class="reserver">
+          <div class="reserver reservs">
             <div class="total">
               <p>Total estimé :</p>
-              <h3>30€</h3>
+              <h2>30€</h2>
             </div>
-            <button class="submit" type="submit">Je réserve ma visite !</button>
+            <button class="submit" type="button">Je réserve ma visite !</button>
           </div>
         </form>
       </section>

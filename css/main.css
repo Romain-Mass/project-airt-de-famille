@@ -21,6 +21,10 @@ header {
   justify-content: space-between;
 }
 
+.right2 {
+  padding: 10px;
+}
+
 .li-nav {
   display: none;
   list-style: none;
