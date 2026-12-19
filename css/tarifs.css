@@ -144,6 +144,52 @@ details[open] .boite > .spoiler::before {
   font-size: 30px;
 }
 
+/* ===== formulaire ===== */
+
+.reserv > form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background-color: white;
+  padding: 24px 16px;
+  border: 2px solid var(--color-noir, #000000);
+  box-shadow: 8px 8px 0px 0px #000000;
+}
+
+.reserv > form > fieldset {
+  border: none;
+}
+
+.reserv > form > fieldset > legend {
+  font-family: 'Figtree';
+  font-size: 18px;
+  font-weight: 800;
+}
+
+.reserv > form > fieldset > .boite-choix > .choix {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.reserv > form > fieldset > .boite-choix > .choix > .chois:nth-child(1) {
+  background-color: #feea0f;
+}
+
+.reserv > form > fieldset > .boite-choix > .choix > .chois {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  width: 90%;
+  gap: 15px;
+  border: 2px solid var(--color-noir, #000000);
+}
+
+form > fieldset > .boite-choix > .dates > label {
+  display: flex;
+  flex-direction: column;
+}
+
 @media screen and (min-width: 768px) {
   .tarifs {
     flex-direction: column;
